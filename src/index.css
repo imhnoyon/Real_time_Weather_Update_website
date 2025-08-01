@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  color: rgb(255,255, 255);
+}
+.app{
+  min-height: 100vh;
+  display: grid;
+  background-color: #008793;
+  background-image: linear-gradient(to right top, #0b344f, #005f7d, #008ea3, #00bfbf, #58f0cf);
+
+}
